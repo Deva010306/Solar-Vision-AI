@@ -1,0 +1,7 @@
+# Solar Vision AI — Requirements
+# Tested with Python 3.13 (standard build, NOT free-threading)
+
+tensorflow>=2.20.0
+streamlit>=1.40.0
+numpy>=1.26.0
+Pillow>=10.4.0
